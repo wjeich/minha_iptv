@@ -3,7 +3,7 @@ name: Atualizar Lista IPTV
 on:
   # Executa 1 vez por dia às 08:00 UTC (05:00 horário de Brasília)
   schedule:
-    - cron: '0 19 * * *'
+    - cron: '0 20 * * *'
   # Permite rodar manualmente pela aba "Actions" do GitHub a qualquer momento
   workflow_dispatch:
 
