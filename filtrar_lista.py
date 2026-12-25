@@ -1,5 +1,3 @@
-#https://raw.githubusercontent.com/diokleycf/iptv-lista/refs/heads/main/LISTA_COMPLETA.m3u
-
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 import re
@@ -7,7 +5,7 @@ import time
 import unicodedata
 import requests
 
-URL_LISTA = "https://raw.githubusercontent.com/diokleycf/iptv-lista/refs/heads/main/LISTA_COMPLETA.m3u"
+URL_LISTA = "https://raw.githubusercontent.com/diokleycf/iptv-lista/main/LISTA_COMPLETA.m3u"
 PASTA_ATUAL = Path(__file__).resolve().parent
 ARQUIVO_FILTRO = PASTA_ATUAL / "lista_de_canais.txt"
 ARQUIVO_SAIDA = PASTA_ATUAL / "lista_validos.m3u"
