@@ -21,10 +21,6 @@ http://186.219.52.187/canal_rural/index.m3u8
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 #EXTINF:-1 tvg-id="Cinemax" tvg-name="Cinemax" tvg-logo="https://img.faz-o-eli.online/cinemax.png",Cinemax
 https://live.lixe.net/hls/g5/CineMax%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-id="Combate" tvg-name="Combate" tvg-logo="https://img.faz-o-eli.online/combate.png",Combate
-https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-id="CNN Brasil" tvg-name="CNN Brasil" tvg-logo="https://img.faz-o-eli.online/cnnbrasil.png",CNN Brasil
-https://live.lixe.net/hls/g3/CNN%20BRASIL%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png",Discovery Channel
 https://live.lixe.net/hls/g3/DISCOVERY%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Kids" tvg-name="Discovery Kids" tvg-logo="https://img.faz-o-eli.online/discoverykids.png",Discovery Kids
@@ -42,15 +38,13 @@ https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO Pop" tvg-name="HBO Pop" tvg-logo="https://img.faz-o-eli.online/hbopop.png",HBO Pop
 https://live.lixe.net/hls/g3/HBO%20POP%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png",HBO Signature
-https://net11.sattvgo.com.br/HBO_SIGNATURE/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+https://eitvplay.appmembers.com.br/event91/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-id="HBO Xtreme" tvg-name="HBO Xtreme" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png",HBO Xtreme
 https://live.lixe.net/hls/g3/HBO%20XTREME%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="History" tvg-name="History" tvg-logo="https://img.faz-o-eli.online/history.png",History
 https://live.lixe.net/hls/g3/History%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Jovem Pan News" tvg-name="Jovem Pan News" tvg-logo="https://www.tvlogo.org/brazil/jovem-pan-news-br.png",Jovem Pan News
 https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8
-#EXTINF:-1 tvg-id="Multishow" tvg-name="Multishow" tvg-logo="https://img.faz-o-eli.online/multishow.png",Multishow
-https://live.lixe.net/hls/g3/MULTISHOW%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.br@SD" tvg-name="Nickelodeon (Brazil)" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon (Brazil)
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="Premiere Clubes" tvg-name="Premiere Clubes" tvg-logo="https://img.faz-o-eli.online/premiere.png",Premiere Clubes
@@ -77,8 +71,6 @@ https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/Telecine%20Action%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Telecine Cult" tvg-name="Telecine Cult" tvg-logo="https://img.faz-o-eli.online/telecinecult.png",Telecine Cult
 https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-id="Telecine Touch" tvg-name="Telecine Touch" tvg-logo="https://img.faz-o-eli.online/telecinetouch.png",Telecine Touch
-https://live.lixe.net/hls/g3/Telecine%20Touch%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="TooncastBrasil.br@SD" tvg-name="Tooncast Brasil" tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",Tooncast Brasil
 https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 #EXTINF:-1 tvg-id="Universal TV" tvg-name="Universal TV" tvg-logo="https://img.faz-o-eli.online/universaltv.png",Universal TV
